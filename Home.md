@@ -3,6 +3,7 @@
 **Description:**
 
 The Study Buddy App is a mobile app designed to enhance collaborative studying. It provides a platform for students to create study groups, communicate with peers, share resources, and track their study progress. The app aims to foster a supportive learning community and improve academic performance through effective collaboration and resource sharing.
+
 **Problem:**
 The Study Buddy App addresses the challenge of studying in isolation and the limited access to study resources. Many students struggle to find study partners or engage in group discussions, leading to reduced motivation and learning efficiency. Additionally, the lack of centralized resources and difficulty in coordinating study schedules hinders students' ability to access relevant materials and share knowledge effectively. The Study Buddy App aims to bridge these gaps by providing a convenient and interactive platform for students to connect, collaborate, and access shared resources.
 
