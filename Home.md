@@ -9,10 +9,15 @@ The app addresses the common challenges faced by individuals when seeking health
 **In Scope (Features/Functions):**
 
 a)User Registration and Login: Allow users to create accounts and log in securely.
+
 b)Lab Test Booking: Users can easily browse and book various lab tests from reputable healthcare providers.
+
 c)Doctor Appointment Booking: Schedule appointments with healthcare professionals based on specialty, availability, and location.
+
 d)Medicine Purchase: Browse, order, and purchase prescription and over-the-counter medications from trusted pharmacies.
+
 e)Order and Appointment Management: Enable users to view, edit, and cancel their orders and appointments.
+
 f)Payment Integration: Securely handle transactions for services and medications.
  
 
