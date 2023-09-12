@@ -1,24 +1,25 @@
-**Project Title: Study Buddy App**
+**Project Title: MediLink**
 
-**Description:**
+**Project Description:**
+MediLink is an app designed to empower users with convenient and accessible healthcare solutions. Its goal is to streamline healthcare services by offering a one-stop platform for users to create accounts, log in, and access a wide range of essential healthcare services, including booking lab tests, scheduling doctor appointments, purchasing medications, and effortlessly managing orders and appointments. With MediLink, we aim to bring healthcare to your fingertips, making it easier for individuals to take control of their well-being.
 
-The Study Buddy App is a mobile app designed to enhance collaborative studying. It provides a platform for students to create study groups, communicate with peers, share resources, and track their study progress. The app aims to foster a supportive learning community and improve academic performance through effective collaboration and resource sharing.
+**Problem Statement:**
+The app addresses the common challenges faced by individuals when seeking healthcare services. These challenges include long waiting times for doctor appointments, difficulty in accessing reliable information about available medical tests, and the inconvenience of purchasing medications. Additionally, managing and tracking healthcare orders and appointments can be cumbersome. mediLink aims to alleviate these pain points by providing a user-friendly and accessible platform for all healthcare needs.
 
-**Problem:**
+**In Scope (Features/Functions):**
 
-The Study Buddy App addresses the challenge of studying in isolation and the limited access to study resources. Many students struggle to find study partners or engage in group discussions, leading to reduced motivation and learning efficiency. Additionally, the lack of centralized resources and difficulty in coordinating study schedules hinders students' ability to access relevant materials and share knowledge effectively. The Study Buddy App aims to bridge these gaps by providing a convenient and interactive platform for students to connect, collaborate, and access shared resources.
-
-**Features:**
-1. User Registration and Authentication: Allow users to create accounts and log in securely.
-2. Study Group Creation: Enable users to create study groups and invite others to join.
-3. Group Chat and Messaging: Provide chat functionality within study groups for communication and resource sharing.
-4. Resource Sharing: Allow users to share study materials, notes, and relevant links within study groups.
-5. Study Event Calendar: Implement a calendar feature to schedule and manage study sessions and group meetings.
-6. Progress Tracking: Enable users to track their study progress, set goals, and view achievements.
+    1. User Registration and Login: Allow users to create accounts and log in securely.
+    2. Lab Test Booking: Users can easily browse and book various lab tests from reputable healthcare providers.
+    3. Doctor Appointment Booking: Schedule appointments with healthcare professionals based on specialty, availability, and location.
+    4. Medicine Purchase: Browse, order, and purchase prescription and over-the-counter medications from trusted pharmacies.
+    5. Order and Appointment Management: Enable users to view, edit, and cancel their orders and appointments.
+    6. Payment Integration: Securely handle transactions for services and medications.
+ 
 
 **Risks:**
-1. Competition: There is a risk of competing study-related apps or platforms that may attract potential users away from the Study Buddy App. To mitigate this risk, I will focus on delivering a superior user experience, emphasizing the unique value and features of the app.
-2. User Resistance: Some users may resist adopting a new study tool or app. To address this, I will conduct user research and engage in user testing to ensure the app is user-friendly, and addresses the pain points of our target audience.
-3. Internet Access Cost: Internet access costs may be a concern for some users, particularly in areas with limited connectivity. I will optimize the app to work efficiently with varying levels of internet access, implement data-saving techniques, and consider offline capabilities to ensure usability in low-connectivity situations.
 
+    1. Competition Sabotaging: The healthcare industry is competitive, and there may be attempts by competitors to undermine the app's credibility or market presence. We will address this by ensuring the app's security and reputation are maintained and actively monitored.
 
+    2. User Resistance: Some users may be hesitant to embrace digital healthcare solutions due to concerns about data privacy or technology literacy. We will address this by prioritizing user education, clear privacy policies, and user-friendly interfaces.
+
+    3. Internet Access Costs: High data costs may limit access for users with limited internet resources. To mitigate this, we will optimize the app for data efficiency and explore partnerships with telecom providers to offer affordable data packages.
