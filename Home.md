@@ -7,6 +7,7 @@ MediLink is an app designed to empower users with convenient and accessible heal
 The app addresses the common challenges faced by individuals when seeking healthcare services. These challenges include long waiting times for doctor appointments, difficulty in accessing reliable information about available medical tests, and the inconvenience of purchasing medications. Additionally, managing and tracking healthcare orders and appointments can be cumbersome. mediLink aims to alleviate these pain points by providing a user-friendly and accessible platform for all healthcare needs.
 
 **In Scope (Features/Functions):**
+
     1. User Registration and Login: Allow users to create accounts and log in securely.
     2. Lab Test Booking: Users can easily browse and book various lab tests from reputable healthcare providers.
     3. Doctor Appointment Booking: Schedule appointments with healthcare professionals based on specialty, availability, and location.
@@ -17,7 +18,7 @@ The app addresses the common challenges faced by individuals when seeking health
 
 **Risks:**
 
-    1. Competition Sabotaging: The healthcare industry is competitive, and there may be attempts by competitors to undermine the app's credibility or market presence. We will address this by ensuring the app's security and reputation are maintained and actively monitored.
+ 1. Competition Sabotaging: The healthcare industry is competitive, and there may be attempts by competitors to undermine the app's credibility or market presence. We will address this by ensuring the app's security and reputation are maintained and actively monitored.
 
     2. User Resistance: Some users may be hesitant to embrace digital healthcare solutions due to concerns about data privacy or technology literacy. We will address this by prioritizing user education, clear privacy policies, and user-friendly interfaces.
 
